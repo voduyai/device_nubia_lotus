@@ -1,0 +1,13 @@
+#
+# Copyright (C) 2024 The Android Open Source Project
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# Product properties for nubia lotus
+
+# Status bar icons
+persist.sys.status_bar_signal_policy=1
+
+# Navigation
+ro.support_one_handed_mode=true

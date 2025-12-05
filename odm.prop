@@ -1,0 +1,11 @@
+#
+# Copyright (C) 2024 The Android Open Source Project
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# ODM properties for nubia lotus
+
+# nubia specific
+ro.vendor.nubia.device=NX733J
+ro.vendor.nubia.platform=SM8750
